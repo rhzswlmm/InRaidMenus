@@ -1,0 +1,6 @@
+{
+  "mergeClientStashAtRaidEnd": true,
+  "enableDepositRoute": false,
+  "verboseLogging": false,
+  "skipMergeWhenClientStashEmpty": true
+}

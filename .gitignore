@@ -1,0 +1,20 @@
+# build output
+bin/
+obj/
+
+# packaged releases
+Release/
+server/ReleaseZip/
+
+# local research (decompiled third-party and game code, logs)
+research/
+
+# internal working notes
+HANDOFF.md
+NEXT_SESSION_PROMPT.md
+
+# editor / OS noise
+.vs/
+*.user
+*.suo
+Thumbs.db
